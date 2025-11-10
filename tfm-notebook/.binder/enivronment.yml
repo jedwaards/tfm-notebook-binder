@@ -1,15 +1,12 @@
-name: binder-env
+name: nanoscope-env
 channels:
-  - conda-forge
   - defaults
 dependencies:
   - python=3.10.11
   - pip
-  - numpy
-  - scipy
-  - pandas
-  - matplotlib
-  - jupyterlab
-  - notebook
   - pip:
-    - nanoscope
+      - nanoscope
+      - matplotlib
+      - numpy
+      - scipy
+      - h5py
